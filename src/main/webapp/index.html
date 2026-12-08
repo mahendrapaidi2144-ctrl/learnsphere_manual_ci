@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LearnSphere · Learn skills that move your career</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎓</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="./"><span class="logo">🎓</span> LearnSphere</a>
+    <nav>
+      <a href="#catalog">Courses</a>
+      <a href="#why">Why us</a>
+      <button class="my-learning" id="myLearningBtn" type="button">
+        My learning <span class="pill" id="enrolledCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <span class="eyebrow">DevOps · Cloud · Security · Java</span>
+      <h1>Learn skills that <span class="grad">move your career</span>.</h1>
+      <p>Hands-on courses from engineers who ship to production every day. Start free, learn at your pace, and earn a certificate.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#catalog">Browse courses</a>
+        <a class="btn ghost" href="#why">How it works</a>
+      </div>
+    </div>
+    <div class="hero-card" aria-hidden="true">
+      <div class="float f1">🐳 Docker</div>
+      <div class="float f2">🛡️ Trivy</div>
+      <div class="float f3">🔍 SonarQube</div>
+      <div class="float f4">🚀 CI/CD</div>
+      <div class="orb"></div>
+    </div>
+  </section>
+
+  <section class="stats" id="stats">
+    <div><strong id="statCourses">–</strong><span>Courses</span></div>
+    <div><strong id="statLearners">–</strong><span>Learners</span></div>
+    <div><strong id="statInstructors">–</strong><span>Instructors</span></div>
+    <div><strong id="statRating">–</strong><span>Avg. rating</span></div>
+  </section>
+
+  <main id="catalog" class="catalog">
+    <div class="catalog-head">
+      <h2>Explore courses</h2>
+      <div class="search">
+        <input id="search" type="search" placeholder="Search courses, topics or instructors…" aria-label="Search courses">
+        <select id="level" aria-label="Level">
+          <option>All</option><option>Beginner</option><option>Intermediate</option><option>Advanced</option>
+        </select>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="tablist"></div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No courses match your search. Try another keyword.</p>
+  </main>
+
+  <section class="why" id="why">
+    <h2>Why learners choose LearnSphere</h2>
+    <div class="why-grid">
+      <article><span>🧪</span><h3>Learn by doing</h3><p>Every lesson ends with a lab you run on real servers.</p></article>
+      <article><span>🧭</span><h3>Clear paths</h3><p>From Linux basics to a full CI/CD pipeline, one step at a time.</p></article>
+      <article><span>🏅</span><h3>Certificates</h3><p>Finish a course and share a verifiable certificate.</p></article>
+      <article><span>💬</span><h3>Mentor support</h3><p>Stuck on a lab? Ask a mentor and get unblocked fast.</p></article>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>© LearnSphere · a CI/CD training app</span>
+    <span class="build" id="build" title="Comes from /health">loading build info…</span>
+  </footer>
+
+  <dialog id="modal">
+    <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

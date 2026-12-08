@@ -1,0 +1,9 @@
+target/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+# Holds passwords and tokens: never commit it
+scripts/pipeline.env
